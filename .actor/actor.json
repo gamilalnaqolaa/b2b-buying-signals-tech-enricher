@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-buying-signals-tech-enricher",
+  "title": "B2B Buying Signals & Tech Stack Enricher",
+  "description": "Enrich any list of B2B company domains with live buying signals: active hiring/careers page & ATS detection (Greenhouse/Lever/Ashby/Workable), recent blog/changelog freshness, 45+ CRM/analytics/ad-pixel/support/payment technologies, and an outbound trigger summary for Clay, Make, and n8n.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

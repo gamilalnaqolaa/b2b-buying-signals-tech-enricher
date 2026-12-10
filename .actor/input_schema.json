@@ -1,0 +1,59 @@
+{
+  "title": "B2B Buying Signals & Tech Stack Enricher Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Company Domains or URLs",
+      "type": "array",
+      "description": "List of B2B company domains or homepage URLs (e.g. linear.app, vercel.com, stripe.com).",
+      "editor": "stringList",
+      "prefill": [
+        "https://linear.app",
+        "https://vercel.com",
+        "https://apify.com"
+      ]
+    },
+    "inputDatasetId": {
+      "title": "Optional Apify Dataset ID",
+      "type": "string",
+      "description": "Pipe company websites directly from another Apify Actor dataset.",
+      "editor": "textfield"
+    },
+    "datasetUrlField": {
+      "title": "Dataset URL Field Name",
+      "type": "string",
+      "description": "Field name containing the URL/domain when using inputDatasetId (default: website).",
+      "default": "website",
+      "editor": "textfield"
+    },
+    "checkCareersPage": {
+      "title": "Probe Careers / Hiring Signal",
+      "type": "boolean",
+      "description": "Fetch discovered /careers or /jobs page to detect active hiring and ATS platform (Greenhouse, Lever, Ashby, Workable, Recruitee, etc.).",
+      "default": true
+    },
+    "checkChangelogOrBlog": {
+      "title": "Probe Changelog / Blog Activity",
+      "type": "boolean",
+      "description": "Check discovered /changelog, /blog, or RSS feed for most recent publish date to measure product/marketing velocity.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrent Requests",
+      "type": "integer",
+      "description": "Number of company domains to enrich in parallel.",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 30
+    },
+    "requestTimeoutSeconds": {
+      "title": "Request Timeout (seconds)",
+      "type": "integer",
+      "description": "HTTP timeout per page fetch in seconds.",
+      "default": 12,
+      "minimum": 4,
+      "maximum": 30
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Buying Signals & Tech Stack Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Enriched B2B Buying Signals",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

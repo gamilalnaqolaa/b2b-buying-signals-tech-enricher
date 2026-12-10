@@ -1,0 +1,42 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Buying Signals & Tech Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "buyingIntentScore",
+          "isHiring",
+          "atsPlatform",
+          "adPixelsActive",
+          "crmAndMarketingStack",
+          "analyticsStack",
+          "supportAndChatStack",
+          "paymentStack",
+          "latestActivityDate",
+          "buyingSignals",
+          "outboundTriggerSummary"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "buyingIntentScore": { "label": "Signal Score", "format": "number" },
+          "isHiring": { "label": "Hiring", "format": "boolean" },
+          "atsPlatform": { "label": "ATS", "format": "text" },
+          "adPixelsActive": { "label": "Ad Pixels", "format": "array" },
+          "crmAndMarketingStack": { "label": "CRM / Marketing", "format": "array" },
+          "analyticsStack": { "label": "Analytics", "format": "array" },
+          "supportAndChatStack": { "label": "Support / Chat", "format": "array" },
+          "paymentStack": { "label": "Payments", "format": "array" },
+          "latestActivityDate": { "label": "Latest Update", "format": "text" },
+          "buyingSignals": { "label": "Signals", "format": "array" },
+          "outboundTriggerSummary": { "label": "Outbound Trigger", "format": "text" }
+        }
+      }
+    }
+  }
+}
