@@ -32,3 +32,11 @@ Built for **outbound agencies, SDRs, RevOps, Clay tables, Make.com, and n8n**.
 
 ## Pricing (Pay-Per-Event)
 Pay only per **`company-signals-enriched`** record pushed to your dataset (zero subscription required).
+
+
+---
+
+## Free n8n & Make.com Templates + Companion Actors (`gamil-labs`)
+- **Free B2B Agency Lead Machine Workflow (n8n + Make.com JSON):** [apify-n8n-make-b2b-templates](https://github.com/gamilalnaqolaa/apify-n8n-make-b2b-templates)
+- [**Website Lead Enricher & Redesign Opportunity Auditor**](https://apify.com/gamil-labs/website-lead-enricher-auditor) — Extract ranked business emails, phones, CMS/tech stack, and a 0–100 Opportunity Score.
+- [**SaaS Pricing Page Extractor & Competitor Monitor**](https://apify.com/gamil-labs/saas-pricing-intelligence-monitor) — Track competitor pricing tiers, trials, enterprise gates, and SHA-256 price changes.
